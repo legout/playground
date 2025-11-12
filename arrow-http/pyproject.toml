@@ -1,0 +1,18 @@
+[project]
+name = "arrow-http"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.121.1",
+    "pyarrow>=22.0.0",
+    "uvicorn>=0.38.0",
+    "requests>=2.31.0",
+    "grpcio>=1.59.0",
+    "grpcio-tools>=1.59.0",
+    "ipython>=9.7.0",
+    "duckdb>=1.4.2",
+    "adbc-driver-flightsql>=1.9.0",
+    "pandas>=2.3.3",
+]
