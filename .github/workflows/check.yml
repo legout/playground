@@ -12,3 +12,4 @@ jobs:
         if: github.event_name == 'pull_request'
         run: sleep 240
       - run: sh scripts/check.sh
+      - run: sh scripts/test-check.sh
